@@ -1,0 +1,6 @@
+{
+  "name": "KoinNusantara",
+  "description": "Prototipe interaktif lobi game kasual, permainan ubin Mahjong cascade, dompet virtual, dan simulasi top-up 100% koin lokal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
